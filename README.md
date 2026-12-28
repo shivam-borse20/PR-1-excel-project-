@@ -8,6 +8,9 @@ A practical Excel data analysis project created using WPS Office, featuring 24 q
 
 ### Learn spreadsheet skills through practical challenges
 
+
+workbook sheet link (https://docs.google.com/spreadsheets/d/1DSc4_Ws5AsKON6KBwoQlox-WqGDFRGxD/edit?usp=drivesdk&ouid=103193721619491609865&rtpof=true&sd=true)
+
 A hands-on workbook created in **WPS Office Spreadsheets**, featuring **24 questions across 10 tasks** and practice datasets for students, sales, and employees.
 
 ![WPS Office](https://img.shields.io/badge/Created%20with-WPS%20Office-217346?style=for-the-badge)
